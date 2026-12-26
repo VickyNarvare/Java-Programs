@@ -4,4 +4,4 @@ public class Q3 {
     int y = 2;
     System.out.println("ans is : " + x / y);
   }
-}A:\Java Programs\Q5.java
+}

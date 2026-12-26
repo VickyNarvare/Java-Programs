@@ -8,10 +8,10 @@ public class Q5 {
     System.out.println("Enter second Number: ");
     int y = inputScanner.nextInt();
     System.out.println("Enter operator : ");
-    String operator = inputScanner.next();
+    char operator = inputScanner.next().charAt(0);
     switch (operator) {
       case '+':
-        System.out.println("the Sum of x and y is :  " + (x + y));
+        System.out.println("the Sum of x and y is : " + (x + y));
         break;
       case '-':
         System.out.println("the Difference of x and y is : " + (x - y));
@@ -24,10 +24,10 @@ public class Q5 {
         break;
       case '%':
         System.out.println("the Remainder of x and y is : " + (x % y));
-        break;
-      default:
-        System.err.println("Invalid operator. Please enter a valid operator.");
-        break;
+        	break;
+      		default:
+        		System.err.println("Invalid operator");
+       		 break;
     }
     inputScanner.close();
   }
