@@ -24,10 +24,10 @@ public class Q5 {
         break;
       case '%':
         System.out.println("the Remainder of x and y is : " + (x % y));
-        	break;
-      		default:
-        		System.err.println("Invalid operator");
-       		 break;
+        break;
+      default:
+        System.err.println("Invalid operator");
+        break;
     }
     inputScanner.close();
   }
