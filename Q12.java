@@ -9,9 +9,9 @@ public class Q12 {
     int y = inputScanner.nextInt();
     System.out.println("Enter operator : ");
     int z = inputScanner.nextInt();
-    if (x>y && x>z) {
+    if (x>=y && x>=z) {
       System.out.println("First number is the largest number ");
-    } else if (y>z) {
+    } else if (y>=z && y>= x) {
       System.out.println("The largest number is: " + y);
     } else {
       System.out.println("The largest number is: " + z);
