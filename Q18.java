@@ -17,4 +17,4 @@ public class Q18 {
     System.out.println("Percentage: " + result + "%");
     input.close();
   }
-}
+} 
